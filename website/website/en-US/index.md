@@ -23,6 +23,21 @@ Open Culture: Our initiatives include wikis, open-source software, open data, di
 
 ### General Assembly meetings
 
+#### [Upcoming] 2026-12-23：2026年第3次社群大會
+
+* 時間：2026-12-23 週三（UTC+8）
+  * 課表第4節11:00 – 12:10開始入場
+  * 課表第5節12:10正式開始 – 預計13:00以前結束
+* 地點：紹謨紀念體育館1樓SG144聯合社團辦公室
+* 對象：
+  * 社群參與者
+  * 有意願參與社群者
+* 報告事項：
+  * 2026年度總結
+* 討論事項：
+  * 社群未來發展方向
+  * 選舉第4屆理事席次3位 + 監事席次1位
+
 #### [已結束] 2026-06-22：2026年第2次社群大會
 
 * 時間：2026-06-22 13:00 – 14:00（UTC+8）
@@ -30,11 +45,6 @@ Open Culture: Our initiatives include wikis, open-source software, open data, di
 * 討論事項：
   * 社群未來發展方向
   * 補選理事席次缺額
-
-#### [已結束] 2026-03-09：2026年第1次社群大會
-
-* 時間：2026-03-09 12:00 – 14:00（UTC+8）
-* 地點：紹謨紀念體育館SG144聯合社團辦公室
 
 ### Community gatherings
 
