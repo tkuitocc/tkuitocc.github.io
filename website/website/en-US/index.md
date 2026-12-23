@@ -23,7 +23,7 @@ Open Culture: Our initiatives include wikis, open-source software, open data, di
 
 ### General Assembly meetings
 
-#### [Upcoming] 2026-12-23：2026年第3次社群大會
+#### [已結束] 2026-12-23：2026年第3次社群大會
 
 * 時間：2026-12-23 週三（UTC+8）
   * 課表第4節11:00 – 12:10開始入場
