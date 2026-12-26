@@ -61,7 +61,7 @@ const config = {
                     id: 'docs',
                     path: 'docs',
                     routeBasePath: '/docs',
-                    sidebarPath: "./sidebars.js",
+                    sidebarPath: "./src/sidebars/sidebar_docs.js",
                     numberPrefixParser: false,
                     // Please change this to your repo.
                     // Remove this to remove the "edit this page" links.
@@ -90,7 +90,7 @@ const config = {
                 id: 'website',
                 path: 'website',
                 routeBasePath: '/',
-                sidebarPath: './sidebars.js',
+                sidebarPath: './src/sidebars/sidebar_website.js',
                 numberPrefixParser: false,
                 editUrl: "https://github.com/tkuitocc/docs/blob/main/website/",
             },
