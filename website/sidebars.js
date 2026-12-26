@@ -23,7 +23,7 @@ const sidebars = {
       collapsible: false,
       link: {
         type: 'doc',
-        id: 'index',
+        id: 'docs',
       },
       items: [
         {
