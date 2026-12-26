@@ -12,3 +12,5 @@ This is the project homepage of Dauphin-iOS.
 * [Source code](https://github.com/tkuitocc/dauphin-ios)
 * [Documentation](/docs/dauphin-ios)
 * [Code documentation](https://tkuitocc.github.io/dauphin-ios/docs)
+
+<DocCardList />

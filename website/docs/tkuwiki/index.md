@@ -12,3 +12,5 @@ This is the project homepage of TKU Wiki.
 * [Source code (Miraheze configuration)](https://github.com/miraheze/mw-config)
 * [Documentation](/docs/tkuwiki)
 * [Code documentation (MediaWiki)](https://doc.wikimedia.org/)
+
+<DocCardList />
