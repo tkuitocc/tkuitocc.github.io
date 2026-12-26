@@ -11,7 +11,7 @@ sidebar_position: 1
 * [如何編輯 GitHub 檔案?](./edit.md)
 * [如何編輯網站?](./edit-website.md)
 * [如何新增公告及活動?](./announcement.md)
-* [如何使用 Github Pages 部署營隊網站?](./github-pages.md)
+* [如何使用 GitHub Pages 部署營隊網站?](./github-pages.md)
 
 ## 常見及不常見問題
 
