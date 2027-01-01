@@ -26,7 +26,7 @@ Font ligatures should be disabled by default.
 
 ### Monospace
 
-### JetBrains Mono
+#### JetBrains Mono
 
 #### Liberation Mono
 
